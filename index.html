@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0d9">
+  <title>Hey, Laras! 🌼</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sun sun-one"></div>
+  <div class="sun sun-two"></div>
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+
+  <button class="music-btn" id="musicBtn" type="button" aria-pressed="false">
+    <span class="music-note">♫</span><span id="musicText">Putar lagu</span>
+  </button>
+  <audio id="bgMusic" preload="metadata" loop>
+    <source src="Hindia - Kita ke Sana (Official Lyric Video).mp3" type="audio/mpeg">
+  </audio>
+
+  <main class="page">
+    <header class="hero">
+      <div class="pill"><span class="spark">✦</span> GOOD VIBES ONLY <span class="spark">✦</span></div>
+      <div class="big-flower" aria-hidden="true">🌼</div>
+      <h1>HEY, <span>LARAS!</span></h1>
+      <p class="hero-copy">A little sunshine, a little laughter,<br>and a whole lot of good things for you.</p>
+      <div class="sticker-row" aria-hidden="true">
+        <span class="sticker s1">🌈</span><span class="sticker s2">🌷</span>
+        <span class="sticker s3">🦋</span><span class="sticker s4">🍒</span>
+        <span class="sticker s5">✨</span>
+      </div>
+    </header>
+
+    <section class="welcome-card">
+      <div class="card-topline"><span>THE HAPPY LITTLE CORNER</span><span>NO. 01</span></div>
+      <div class="smiley">☺</div>
+      <p class="tiny-title">SURPRISE, SURPRISE!</p>
+      <h2>Hari ini wajib<br><em>ada senyumnya!</em></h2>
+      <p class="welcome-copy">Ada pesan kecil yang diracik khusus buat kamu.<br>Siap-siap, ya. Isinya penuh energi positif! 💛</p>
+      <button class="open-btn" id="openBtn">Buka kejutan <span>↗</span></button>
+      <p class="hint" id="hint">Klik tombolnya, let the good vibes begin!</p>
+    </section>
+
+    <section class="message-card hidden" id="messageCard" aria-hidden="true">
+      <div class="message-deco">✿</div>
+      <div class="message-label">A NOTE FULL OF SUNSHINE</div>
+      <h2>Untuk Laras yang<br><em>penuh warna!</em></h2>
+      <p>Hai, Laras! 🌻</p>
+      <p>Hai May cantik, semoga hari-harimu selalu punya warna, cerita seru yang nda ada habisnya, dan segudang alasan buat ketawa sampai sakit perut. Terus bawa energi ceriamu ke mana pun kamu melangkah, ya, soalnya hal-hal receh dan sederhana sekalipun bisa mendadak berubah jadi momen paling seru kalau dijalani sama kamu. Ada sesuatu yang indah dan beda dari caramu menikmati hari santai, apa adanya, tulus, dan entah gimana selalu sukses bikin suasana di sekitarmu jadi lebih hidup, hangat, dan pastinya anti garing.
+Jangan pernah takut, ragu, apalagi minder buat jadi diri sendiri, May. Punya stok cerita dari A sampai Z, hobi ngobrol ke sana kemari tanpa kehabisan topik, gampang ketawa cuma gara-gara hal sepele, atau punya semangat yang kadang meledak-ledak itu justru bagian dari warna unikmu yang paling berharga. Kamu cantik bukan cuma pas lagi senyum manis atau tampil rapi, tapi juga pas lagi heboh sendiri, lagi serius mikirin sesuatu, sampai pas lagi ketawa lepas dengan segala tingkah unikmu yang nda ada duplikatnya di mana-mana. Dunia ini jujur butuh lebih banyak orang kayak kamu yang berani nyebarin aura positif dengan caranya sendiri tanpa harus jaim atau sibuk ngikutin standar orang lain.</p>
+      <p>Kalau suatu saat ketemu hari yang lagi zonk, rasanya berat, bikin capek, atau bikin langkahmu agak melambat dari biasanya, ingat baik-baik ya: satu hari yang nyebelin nda bakal ngerusak keseluruhan perjalananmu yang keren ini. Kamu nda wajib kelihatan ceria terus 24 jam nonstop kayak baterai HP yang baru dicabut dari charger. Manusiawi banget kok kalau sesekali pengin mode hemat daya. Nda apa-apa banget buat rebahan bentar, jajan makanan favorit, nonton sesuatu yang lucu, tarik napas panjang, dan nge-charge energi dulu sampai penuh lagi. Nanti kalau hatimu udah lebih ringan dan siap, baru gas lagi pelan-pelan. Tenang aja, level cantik, manis, dan unikmu nda bakal berkurang sedikit pun cuma gara-gara lagi capek atau butuh istirahat.
+Kamu boleh banget punya target besar, rencana panjang, dan mimpi setinggi langit, tapi jangan sampai lupa menikmati hal-hal kecil di sepanjang jalan, kayak obrolan random tengah malam, tawa yang muncul tiba-tiba tanpa rencana, angin sore yang adem, atau momen tenang yang bikin hati lega. Kadang justru dari hal-hal kecil itulah energi bahagiamu terkumpul paling banyak.</p>
+      <p>Semoga ke depannya makin banyak kesempatan baik yang nyamperin kamu, semua urusan dan rencanamu dilancarin dari awal sampai akhir, langkahmu selalu dijauhkan dari drama yang nda perlu, dan hidupmu dikelilingi orang-orang baik yang tulus serta sefrekuensi. Apa pun yang lagi kamu perjuangin dan usahain pelan-pelan saat ini, semoga semuanya nemu jalan dan hasil terbaiknya di waktu yang paling pas. Pokoknya, tetap jadi May cantik yang seru, indah, unik, apa adanya, dan selalu berhasil bikin hari orang lain ikut cerah cuma gara-gara kehadiranmu!</p>
+      <p class="last-line">Keep shining, keep laughing, and keep being wonderfully YOU! 💖</p>
+      <div class="signature">Sending sunshine & good vibes,<br><strong>Your little cheer squad ✨</strong></div>
+    </section>
+
+    <section class="photo-section hidden" id="photoSection" aria-hidden="true">
+      <div class="section-heading"><span>📸</span><div><small>THE MAIN CHARACTER</small><h2>Little photo moment</h2></div></div>
+      <div class="photo-wrap">
+        <span class="photo-sticker sticker-heart">♥</span>
+        <span class="photo-sticker sticker-star">✦</span>
+        <div class="photo-frame">
+          <img src="laras-photo.jpg" alt="Foto Laras" id="larasPhoto">
+          <div class="photo-caption">Laras being Laras ♡</div>
+        </div>
+      </div>
+      <p class="photo-note">A little reminder that your presence adds color. 🌈</p>
+    </section>
+
+    <footer>
+      <div class="footer-doodles">✿　♡　✦　🌼　✦　♡　✿</div>
+      <p>Made with extra sprinkles of happiness.</p>
+      <strong>STAY BRIGHT, LARAS!</strong>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

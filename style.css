@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+
+:root{
+  --ink:#3f3551;--purple:#8064a6;--pink:#f49ab5;--orange:#ffad62;
+  --yellow:#ffd66e;--mint:#9ed8c3;--cream:#fffaf0;--white:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;min-height:100vh;overflow-x:hidden;color:var(--ink);
+  font-family:'DM Sans',sans-serif;
+  background:
+    radial-gradient(circle at 12% 13%,#fff 0 4%,transparent 22%),
+    radial-gradient(circle at 92% 36%,#ffe2e9 0 2%,transparent 25%),
+    linear-gradient(135deg,#fff2d9 0%,#ffe9ef 48%,#e9f7ed 100%);
+}
+button{font:inherit;cursor:pointer}
+.sun{position:fixed;z-index:-1;border-radius:50%;filter:blur(2px);opacity:.55;pointer-events:none}
+.sun-one{width:280px;height:280px;left:-140px;top:20%;background:#ffd66e}
+.sun-two{width:330px;height:330px;right:-170px;bottom:3%;background:#b9e6d5}
+.page{width:min(800px,92%);margin:auto;padding:88px 0 55px;text-align:center}
+.music-btn{
+  position:fixed;z-index:20;top:17px;right:18px;display:flex;align-items:center;gap:9px;
+  padding:12px 18px;border:2px solid #fff;border-radius:30px;color:#fff;
+  background:linear-gradient(110deg,#8768aa,#b77baf);font-size:12px;font-weight:800;
+  box-shadow:0 8px 22px #75538b30;transition:.2s
+}
+.music-btn:hover{transform:translateY(-3px) rotate(-2deg)}
+.music-note{font-size:18px}
+.pill{display:inline-block;padding:9px 17px;border:1.5px solid #edb45f;border-radius:30px;
+  color:#946c42;background:#fff9e9;font-size:10px;font-weight:800;letter-spacing:3px}
+.spark{color:#f0a24f;padding:0 5px}
+.big-flower{margin:20px 0 4px;font-size:76px;filter:drop-shadow(0 9px 6px #b48c5530);animation:bounce 3s ease-in-out infinite}
+h1{margin:0;color:var(--ink);font:700 clamp(48px,10vw,88px)/1 'Fredoka',sans-serif;letter-spacing:-2px}
+h1 span{color:#e77f9e;text-shadow:3px 4px 0 #fff}
+.hero-copy{margin:17px auto 0;color:#74657d;font-size:15px;line-height:1.8;font-weight:600}
+.sticker-row{height:70px;display:flex;justify-content:center;align-items:center;gap:25px;margin:12px 0 7px}
+.sticker{display:inline-block;font-size:27px;animation:wobble 3.2s ease-in-out infinite}
+.s2{animation-delay:.2s}.s3{animation-delay:.5s}.s4{animation-delay:.8s}.s5{animation-delay:1s}
+.welcome-card{
+  width:min(530px,100%);margin:12px auto 0;padding:30px 26px 27px;
+  border:3px solid #fff;border-radius:30px;background:#ffffffd9;
+  box-shadow:0 18px 45px #8d66831b,8px 8px 0 #f8c9d7;
+}
+.card-topline{display:flex;justify-content:space-between;color:#ad8e9d;font-size:9px;font-weight:800;letter-spacing:2px}
+.smiley{display:grid;place-items:center;width:54px;height:54px;margin:22px auto 10px;border-radius:18px;
+  background:#fff0c8;color:#e5a04d;font:600 35px 'Fredoka',sans-serif;transform:rotate(-7deg)}
+.tiny-title{margin:10px 0;color:#c17b92;font-size:10px;font-weight:800;letter-spacing:3px}
+.welcome-card h2{margin:0;color:var(--ink);font:700 36px/1.14 'Fredoka',sans-serif}
+.welcome-card h2 em,.message-card h2 em{color:#e47f9d;font-family:'Playfair Display',serif}
+.welcome-copy{margin:14px auto 0;color:#786c7c;font-size:13px;line-height:1.85}
+.open-btn{margin-top:22px;padding:14px 25px;border:0;border-radius:30px;color:#fff;
+  background:linear-gradient(110deg,#f28ca8,#f6ae69);font-size:13px;font-weight:800;
+  box-shadow:0 7px 0 #e9c3a7,0 12px 22px #e59bad35;transition:.2s}
+.open-btn:hover{transform:translateY(-3px);box-shadow:0 10px 0 #e9c3a7,0 15px 25px #e59bad45}
+.open-btn span{padding-left:8px;font-size:17px}
+.hint{margin:17px 0 0;color:#aa91a3;font-size:11px}
+.hidden{display:none!important}
+.message-card{
+  position:relative;max-width:690px;margin:38px auto 0;padding:clamp(27px,6vw,48px);
+  border:3px solid #fff;border-radius:28px;background:#fffdf7ed;text-align:left;
+  box-shadow:0 18px 45px #8d66831b;animation:pop .65s ease both
+}
+.message-deco{position:absolute;right:24px;top:15px;color:#f0a2b7;font-size:35px}
+.message-label{color:#b8879c;font-size:9px;font-weight:800;letter-spacing:2.5px}
+.message-card h2{margin:13px 0 23px;color:var(--ink);font:700 33px/1.18 'Fredoka',sans-serif}
+.message-card p{color:#6d6174;font-size:14px;line-height:1.95;margin:0 0 15px}
+.message-card .last-line{margin-top:23px;color:#a15e83;font-weight:800}
+.signature{margin-top:27px;text-align:right;color:#967a91;font:italic 16px/1.7 'Playfair Display',serif}
+.signature strong{color:#805f91}
+.photo-section{max-width:580px;margin:42px auto 0;animation:pop .7s ease both}
+.section-heading{display:flex;align-items:center;justify-content:center;gap:12px;text-align:left;margin-bottom:18px}
+.section-heading>span{font-size:33px}
+.section-heading small{color:#b27f95;font-size:9px;font-weight:800;letter-spacing:2px}
+.section-heading h2{margin:2px 0 0;font:600 25px 'Fredoka',sans-serif}
+.photo-wrap{position:relative;width:min(360px,90%);margin:auto}
+.photo-frame{padding:13px 13px 17px;background:#fff;border:2px solid #fff;border-radius:7px;
+  box-shadow:0 18px 35px #765d7130;transform:rotate(-1.3deg)}
+.photo-frame img{display:block;width:100%;height:390px;object-fit:cover;object-position:center 38%;background:#f8e9ee}
+.photo-caption{padding-top:12px;color:#866e8d;font:italic 17px 'Playfair Display',serif}
+.photo-sticker{position:absolute;z-index:2;font-size:38px;filter:drop-shadow(0 3px 2px #fff)}
+.sticker-heart{top:-20px;right:-19px;color:#ee88a6;transform:rotate(14deg)}
+.sticker-star{bottom:50px;left:-23px;color:#eeb64d}
+.photo-note{margin:22px 0 0;color:#8e7a8f;font-size:12px;font-weight:600}
+footer{margin-top:52px;padding-top:22px;border-top:2px dashed #e8c5cb;color:#9a8294;font-size:11px;line-height:1.8}
+.footer-doodles{color:#dc9ab0;font-size:21px}
+footer p{margin:8px 0 3px}
+footer strong{color:#a56d91;letter-spacing:2px;font-size:10px}
+.confetti{position:fixed;z-index:0;top:-30px;pointer-events:none;animation:rain linear forwards}
+@keyframes bounce{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-9px) rotate(5deg)}}
+@keyframes wobble{0%,100%{transform:translateY(0) rotate(-7deg)}50%{transform:translateY(-8px) rotate(8deg)}}
+@keyframes pop{from{opacity:0;transform:translateY(20px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes rain{to{transform:translate(var(--drift),110vh) rotate(540deg);opacity:.1}}
+@media(max-width:560px){
+  .page{padding-top:88px}.music-btn{top:10px;right:10px;padding:10px 14px;font-size:11px}
+  .pill{font-size:8px;letter-spacing:2px}.hero-copy{font-size:13px}
+  .sticker-row{gap:17px}.welcome-card{padding:25px 18px;border-radius:24px}
+  .welcome-card h2{font-size:31px}.message-card{padding:27px 21px}
+  .message-card h2{font-size:29px}.message-card p{font-size:13px}
+  .photo-frame img{height:340px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
